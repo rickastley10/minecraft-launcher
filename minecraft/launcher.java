@@ -9,7 +9,7 @@ public class launcher {
     System.out.println("   -= | The Minecraft Launcher | =-   ");
     System.out.println("|= what version to launch?");
     System.out.println("|= (1) Alpha 1.2.3_09 (no SHA1)");
-    System.out.println("|= (2) 1.2.5 (no SHA1)");
+    System.out.println("|= (2) Beta 1.5_01 (no SHA1)");
     
     String ver = scanner.nextLine();
     
